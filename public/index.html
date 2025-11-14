@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NILTON BARBER - Excelência em Estilo Masculino</title>
+    <meta name="description" content="Barbearia premium em Portugal. Classic Fade, Undercut, Barba Modelada e muito mais. Agende seu horário online.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo-small">NB</div>
+                <ul class="nav-menu">
+                    <li><a href="#home" data-testid="link-home">Início</a></li>
+                    <li><a href="#services" data-testid="link-services">Serviços</a></li>
+                    <li><a href="#gallery" data-testid="link-gallery">Galeria</a></li>
+                    <li><a href="#booking" class="btn-primary" data-testid="link-booking">Agendar</a></li>
+                </ul>
+                <button class="mobile-menu-toggle" data-testid="button-mobile-menu" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="logo-container fade-in-up">
+                <img src="/images/logo-nilton.png" alt="Nilton Barber Logo" class="hero-logo">
+            </div>
+            <h1 class="hero-title fade-in-up delay-1" data-testid="text-hero-title">NILTON BARBER</h1>
+            <p class="hero-subtitle fade-in-up delay-2" data-testid="text-hero-subtitle">Excelência em Cuidados Masculinos</p>
+            <a href="#booking" class="btn-hero fade-in-up delay-3" data-testid="button-hero-cta">AGENDAR HORÁRIO</a>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title" data-testid="text-services-title">Nossos Serviços</h2>
+            <p class="section-subtitle">Cortes e tratamentos premium com maestria e estilo</p>
+            
+            <div class="services-grid">
+                <!-- Classic Fade -->
+                <div class="service-card" data-testid="card-service-classic-fade">
+                    <div class="service-image-wrapper">
+                        <div class="service-image" style="background-image: url('/images/services/classic-fade.jpg')"></div>
+                        <span class="badge-popular" data-testid="badge-popular">Popular</span>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-name" data-testid="text-service-name-classic-fade">Classic Fade</h3>
+                        <p class="service-description">Degradê clássico dos lados para o topo, estilo atemporal e limpo</p>
+                        <div class="service-details">
+                            <span class="service-price" data-testid="text-price-classic-fade">€25</span>
+                            <span class="service-duration">45 min</span>
+                        </div>
+                        <button class="btn-secondary" data-testid="button-book-classic-fade" onclick="selectService('classic-fade', 'Classic Fade', '€25', 45)">Agendar</button>
+                    </div>
+                </div>
+
+                <!-- Undercut -->
+                <div class="service-card" data-testid="card-service-undercut">
+                    <div class="service-image-wrapper">
+                        <div class="service-image" style="background-image: url('/images/services/undercut.jpg')"></div>
+                        <span class="badge-popular" data-testid="badge-popular">Popular</span>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-name" data-testid="text-service-name-undercut">Undercut</h3>
+                        <p class="service-description">Contraste acentuado entre os lados raspados e o topo volumoso</p>
+                        <div class="service-details">
+                            <span class="service-price" data-testid="text-price-undercut">€28</span>
+                            <span class="service-duration">50 min</span>
+                        </div>
+                        <button class="btn-secondary" data-testid="button-book-undercut" onclick="selectService('undercut', 'Undercut', '€28', 50)">Agendar</button>
+                    </div>
+                </div>
+
+                <!-- Pompadour -->
+                <div class="service-card" data-testid="card-service-pompadour">
+                    <div class="service-image-wrapper">
+                        <div class="service-image" style="background-image: url('/images/services/pompadour.jpg')"></div>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-name" data-testid="text-service-name-pompadour">Pompadour</h3>
+                        <p class="service-description">Estilo vintage com volume frontal elegante e sofisticado</p>
+                        <div class="service-details">
+                            <span class="service-price" data-testid="text-price-pompadour">€30</span>
+                            <span class="service-duration">55 min</span>
+                        </div>
+                        <button class="btn-secondary" data-testid="button-book-pompadour" onclick="selectService('pompadour', 'Pompadour', '€30', 55)">Agendar</button>
+                    </div>
+                </div>
+
+                <!-- Crew Cut -->
+                <div class="service-card" data-testid="card-service-crew-cut">
+                    <div class="service-image-wrapper">
+                        <div class="service-image" style="background-image: url('/images/services/crew-cut.jpg')"></div>
+                        <span class="badge-popular" data-testid="badge-popular">Popular</span>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-name" data-testid="text-service-name-crew-cut">Crew Cut</h3>
+                        <p class="service-description">Corte militar prático e masculino, sempre impecável</p>
+                        <div class="service-details">
+                            <span class="service-price" data-testid="text-price-crew-cut">€22</span>
+                            <span class="service-duration">35 min</span>
+                        </div>
+                        <button class="btn-secondary" data-testid="button-book-crew-cut" onclick="selectService('crew-cut', 'Crew Cut', '€22', 35)">Agendar</button>
+                    </div>
+                </div>
+
+                <!-- Barba Modelada -->
+                <div class="service-card" data-testid="card-service-barba">
+                    <div class="service-image-wrapper">
+                        <div class="service-image" style="background-image: url('/images/services/barba-modelada.jpg')"></div>
+                        <span class="badge-popular" data-testid="badge-popular">Popular</span>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-name" data-testid="text-service-name-barba">Barba Modelada</h3>
+                        <p class="service-description">Modelagem e manutenção completa da barba com produtos premium</p>
+                        <div class="service-details">
+                            <span class="service-price" data-testid="text-price-barba">€20</span>
+                            <span class="service-duration">30 min</span>
+                        </div>
+                        <button class="btn-secondary" data-testid="button-book-barba" onclick="selectService('barba-modelada', 'Barba Modelada', '€20', 30)">Agendar</button>
+                    </div>
+                </div>
+
+                <!-- Combo Completo -->
+                <div class="service-card featured" data-testid="card-service-combo">
+                    <div class="service-image-wrapper">
+                        <div class="service-image" style="background-image: url('/images/services/combo-completo.jpg')"></div>
+                        <span class="badge-popular" data-testid="badge-popular">Popular</span>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-name" data-testid="text-service-name-combo">Combo Completo</h3>
+                        <p class="service-description">Corte + Barba + Hidratação + Limpeza facial completa</p>
+                        <div class="service-details">
+                            <span class="service-price" data-testid="text-price-combo">€40</span>
+                            <span class="service-duration">75 min</span>
+                        </div>
+                        <button class="btn-secondary" data-testid="button-book-combo" onclick="selectService('combo-completo', 'Combo Completo', '€40', 75)">Agendar</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title" data-testid="text-gallery-title">Nossos Trabalhos</h2>
+            <p class="section-subtitle">Resultados que falam por si</p>
+            
+            <div class="gallery-carousel">
+                <button class="carousel-btn prev" data-testid="button-carousel-prev" aria-label="Anterior">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                </button>
+                
+                <div class="carousel-container">
+                    <div class="carousel-track">
+                        <div class="carousel-slide">
+                            <img src="/images/gallery/corte-1.jpg" alt="Trabalho 1" loading="lazy">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="/images/gallery/corte-2.jpg" alt="Trabalho 2" loading="lazy">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="/images/gallery/corte-3.jpg" alt="Trabalho 3" loading="lazy">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="/images/gallery/corte-4.jpg" alt="Trabalho 4" loading="lazy">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="/images/gallery/corte-5.jpg" alt="Trabalho 5" loading="lazy">
+                        </div>
+                        <div class="carousel-slide">
+                            <img src="/images/gallery/corte-6.jpg" alt="Trabalho 6" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="carousel-btn next" data-testid="button-carousel-next" aria-label="Próximo">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+            </div>
+            
+            <div class="carousel-dots" data-testid="carousel-dots"></div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking">
+        <div class="container">
+            <h2 class="section-title" data-testid="text-booking-title">Agende seu Horário</h2>
+            <p class="section-subtitle">Processo simples e rápido</p>
+            
+            <div class="booking-container">
+                <!-- Step Indicators -->
+                <div class="booking-steps">
+                    <div class="step active" data-step="1">
+                        <div class="step-number">1</div>
+                        <div class="step-label">Serviço</div>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step" data-step="2">
+                        <div class="step-number">2</div>
+                        <div class="step-label">Data & Hora</div>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step" data-step="3">
+                        <div class="step-number">3</div>
+                        <div class="step-label">Seus Dados</div>
+                    </div>
+                    <div class="step-line"></div>
+                    <div class="step" data-step="4">
+                        <div class="step-number">4</div>
+                        <div class="step-label">Confirmação</div>
+                    </div>
+                </div>
+
+                <!-- Booking Form -->
+                <form id="bookingForm" class="booking-form">
+                    <!-- Step 1: Service Selection -->
+                    <div class="form-step active" data-step="1">
+                        <h3 class="form-step-title">Escolha seu Serviço</h3>
+                        <div class="service-selection">
+                            <input type="radio" name="service" id="service-classic-fade" value="classic-fade" data-testid="input-service-classic-fade" required>
+                            <label for="service-classic-fade" class="service-option">
+                                <div class="service-option-image" style="background-image: url('/images/services/classic-fade.jpg')"></div>
+                                <div class="service-option-info">
+                                    <span class="service-option-name">Classic Fade</span>
+                                    <span class="service-option-price">€25 • 45 min</span>
+                                </div>
+                            </label>
+
+                            <input type="radio" name="service" id="service-undercut" value="undercut" data-testid="input-service-undercut">
+                            <label for="service-undercut" class="service-option">
+                                <div class="service-option-image" style="background-image: url('/images/services/undercut.jpg')"></div>
+                                <div class="service-option-info">
+                                    <span class="service-option-name">Undercut</span>
+                                    <span class="service-option-price">€28 • 50 min</span>
+                                </div>
+                            </label>
+
+                            <input type="radio" name="service" id="service-pompadour" value="pompadour" data-testid="input-service-pompadour">
+                            <label for="service-pompadour" class="service-option">
+                                <div class="service-option-image" style="background-image: url('/images/services/pompadour.jpg')"></div>
+                                <div class="service-option-info">
+                                    <span class="service-option-name">Pompadour</span>
+                                    <span class="service-option-price">€30 • 55 min</span>
+                                </div>
+                            </label>
+
+                            <input type="radio" name="service" id="service-crew-cut" value="crew-cut" data-testid="input-service-crew-cut">
+                            <label for="service-crew-cut" class="service-option">
+                                <div class="service-option-image" style="background-image: url('/images/services/crew-cut.jpg')"></div>
+                                <div class="service-option-info">
+                                    <span class="service-option-name">Crew Cut</span>
+                                    <span class="service-option-price">€22 • 35 min</span>
+                                </div>
+                            </label>
+
+                            <input type="radio" name="service" id="service-barba" value="barba-modelada" data-testid="input-service-barba">
+                            <label for="service-barba" class="service-option">
+                                <div class="service-option-image" style="background-image: url('/images/services/barba-modelada.jpg')"></div>
+                                <div class="service-option-info">
+                                    <span class="service-option-name">Barba Modelada</span>
+                                    <span class="service-option-price">€20 • 30 min</span>
+                                </div>
+                            </label>
+
+                            <input type="radio" name="service" id="service-combo" value="combo-completo" data-testid="input-service-combo">
+                            <label for="service-combo" class="service-option">
+                                <div class="service-option-image" style="background-image: url('/images/services/combo-completo.jpg')"></div>
+                                <div class="service-option-info">
+                                    <span class="service-option-name">Combo Completo</span>
+                                    <span class="service-option-price">€40 • 75 min</span>
+                                </div>
+                            </label>
+                        </div>
+                        <button type="button" class="btn-primary btn-next" data-testid="button-next-step-1" onclick="nextStep(1)">Continuar</button>
+                    </div>
+
+                    <!-- Step 2: Date & Time Selection -->
+                    <div class="form-step" data-step="2">
+                        <h3 class="form-step-title">Escolha Data e Horário</h3>
+                        
+                        <div class="date-time-selection">
+                            <div class="date-picker">
+                                <label for="booking-date">Data</label>
+                                <input type="date" id="booking-date" name="date" data-testid="input-date" required>
+                            </div>
+                            
+                            <div class="time-slots" id="timeSlots" data-testid="time-slots">
+                                <p class="loading-message">Selecione uma data para ver horários disponíveis</p>
+                            </div>
+                        </div>
+
+                        <div class="form-buttons">
+                            <button type="button" class="btn-secondary btn-prev" data-testid="button-prev-step-2" onclick="prevStep(2)">Voltar</button>
+                            <button type="button" class="btn-primary btn-next" data-testid="button-next-step-2" onclick="nextStep(2)">Continuar</button>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Personal Information -->
+                    <div class="form-step" data-step="3">
+                        <h3 class="form-step-title">Seus Dados</h3>
+                        
+                        <div class="form-fields">
+                            <div class="form-group">
+                                <label for="client-name">Nome Completo</label>
+                                <input type="text" id="client-name" name="name" data-testid="input-name" placeholder="Seu nome completo" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="client-email">Email</label>
+                                <input type="email" id="client-email" name="email" data-testid="input-email" placeholder="seu@email.com" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="client-phone">Telefone</label>
+                                <input type="tel" id="client-phone" name="phone" data-testid="input-phone" placeholder="(00) 00000-0000" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="client-notes">Observações (opcional)</label>
+                                <textarea id="client-notes" name="notes" data-testid="input-notes" placeholder="Alguma preferência ou observação?" rows="3"></textarea>
+                            </div>
+                        </div>
+
+                        <div class="form-buttons">
+                            <button type="button" class="btn-secondary btn-prev" data-testid="button-prev-step-3" onclick="prevStep(3)">Voltar</button>
+                            <button type="button" class="btn-primary btn-next" data-testid="button-next-step-3" onclick="nextStep(3)">Continuar</button>
+                        </div>
+                    </div>
+
+                    <!-- Step 4: Confirmation -->
+                    <div class="form-step" data-step="4">
+                        <h3 class="form-step-title">Confirme seu Agendamento</h3>
+                        
+                        <div class="booking-summary" id="bookingSummary" data-testid="booking-summary">
+                            <!-- Summary will be populated by JavaScript -->
+                        </div>
+
+                        <div class="form-buttons">
+                            <button type="button" class="btn-secondary btn-prev" data-testid="button-prev-step-4" onclick="prevStep(4)">Voltar</button>
+                            <button type="submit" class="btn-primary" data-testid="button-confirm-booking">
+                                <span class="btn-text">Confirmar Agendamento</span>
+                                <span class="btn-loading" style="display: none;">
+                                    <svg class="spinner" viewBox="0 0 24 24">
+                                        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" fill="none" opacity="0.25"></circle>
+                                        <path fill="currentColor" d="M12 2a10 10 0 0 1 10 10h-4a6 6 0 0 0-6-6V2z" opacity="0.75"></path>
+                                    </svg>
+                                    Processando...
+                                </span>
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal" data-testid="modal-success">
+        <div class="modal-content">
+            <div class="modal-icon">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#FFD700" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="M8 12l2 2 4-4"></path>
+                </svg>
+            </div>
+            <h3 class="modal-title">Agendamento Confirmado!</h3>
+            <p class="modal-message" data-testid="text-success-message">Seu horário foi reservado com sucesso. Você receberá um email de confirmação em breve.</p>
+            <button class="btn-primary" data-testid="button-close-modal" onclick="closeModal()">Fechar</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">NB</div>
+                    <p class="footer-tagline">Excelência em Estilo Masculino</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Horários</h4>
+                    <p>Segunda: Fechado</p>
+                    <p>Ter - Sex: 09:00 - 19:00</p>
+                    <p>Sábado: 09:00 - 17:00</p>
+                    <p>Domingo: Fechado</p>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contato</h4>
+                    <p>Email: contato@niltonbarber.pt</p>
+                    <p>Tel: +351 XXX XXX XXX</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Nilton Barber. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="/script.js"></script>
+</body>
+</html>

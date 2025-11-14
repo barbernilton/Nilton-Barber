@@ -1,0 +1,14 @@
+{
+  "name": "nilton-barber",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Site premium de barbearia com agendamento integrado ao Google Calendar",
+  "scripts": {
+    "dev": "node server/index.js",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "googleapis": "^166.0.0"
+  }
+}
